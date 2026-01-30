@@ -1,0 +1,6 @@
+pydantic-ai
+pydantic
+requests
+python-dotenv
+nest-asyncio
+openai
